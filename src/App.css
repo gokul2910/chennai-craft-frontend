@@ -354,3 +354,13 @@ button:disabled {
   background: #f9dcdc;
   color: #b00020;
 }   
+
+.item-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.item-right .badge {
+  margin-left: 0;
+}

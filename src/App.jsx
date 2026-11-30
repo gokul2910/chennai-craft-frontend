@@ -8,6 +8,7 @@ import Cart from './pages/Cart';
 import Checkout from './pages/Checkout';
 import Home from './pages/Home';
 import Login from './pages/Login';
+import MyOrders from './pages/MyOrders';
 import ProductDetail from './pages/ProductDetail';
 import Register from './pages/Register';
 import SellerApply from './pages/SellerApply';
@@ -30,6 +31,14 @@ export default function App() {
               element={
                 <RequireAuth>
                   <Checkout />
+                </RequireAuth>
+              }
+            />
+            <Route
+              path="/orders"
+              element={
+                <RequireAuth roles={['CUSTOMER', 'SELLER']}>
+                  <MyOrders />
                 </RequireAuth>
               }
             />

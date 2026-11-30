@@ -69,7 +69,9 @@ export default function Checkout() {
           Payment is not integrated yet (demo). Sellers can see your phone and address to
           arrange delivery.
         </p>
-        <Link to="/">Continue shopping</Link>
+             <p>
+          <Link to="/orders">View my orders</Link> | <Link to="/">Continue shopping</Link>
+        </p>
       </main>
     );
   }
