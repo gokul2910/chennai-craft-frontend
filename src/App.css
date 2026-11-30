@@ -279,3 +279,78 @@ button:disabled {
   color: #6b6558;
   font-size: 0.75rem;
 }
+
+.order-card {
+  background: #fff;
+  border: 1px solid #e5e2da;
+  border-radius: 8px;
+  padding: 4px 16px 12px;
+  margin-bottom: 12px;
+}
+
+.order-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.order-head .badge {
+  margin-left: 0;
+}
+
+.filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.filter select {
+  padding: 6px 10px;
+  border: 1px solid #cfcabd;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.tab {
+  background: #efe7da;
+  color: #6b6558;
+}
+
+.tab.active {
+  background: #b4491f;
+  color: #fff;
+}
+
+.status-placed {
+  background: #e3ecfa;
+  color: #1f4e8c;
+}
+
+.status-confirmed {
+  background: #fdf0d5;
+  color: #8a5a00;
+}
+
+.status-shipped {
+  background: #e6e0f5;
+  color: #4a3a8c;
+}
+
+.status-delivered {
+  background: #dff3e4;
+  color: #1b6e2d;
+}
+
+.status-cancelled {
+  background: #f9dcdc;
+  color: #b00020;
+}   

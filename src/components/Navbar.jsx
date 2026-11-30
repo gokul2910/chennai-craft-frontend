@@ -18,7 +18,13 @@ export default function Navbar() {
       <nav>
         <Link to="/cart">Cart ({count})</Link>
         {user?.role === 'CUSTOMER' && <Link to="/seller/apply">Become a seller</Link>}
-        {user?.role === 'SELLER' && <Link to="/seller/products">My shop</Link>}
+        {user?.role === 'SELLER' && (
+          <>
+            <Link to="/seller/products">My shop</Link>
+            <Link to="/seller/orders">Orders</Link>
+          </>
+        )}
+        {user?.role === 'ADMIN' && <Link to="/admin/sellers">Seller requests</Link>}
         {user ? (
           <>
             <span>Hi, {user.name}</span>

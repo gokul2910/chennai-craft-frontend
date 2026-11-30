@@ -3,6 +3,7 @@ import AuthProvider from './auth/AuthProvider';
 import CartProvider from './cart/CartProvider';
 import Navbar from './components/Navbar';
 import RequireAuth from './components/RequireAuth';
+import AdminSellers from './pages/AdminSellers';
 import Cart from './pages/Cart';
 import Checkout from './pages/Checkout';
 import Home from './pages/Home';
@@ -10,6 +11,7 @@ import Login from './pages/Login';
 import ProductDetail from './pages/ProductDetail';
 import Register from './pages/Register';
 import SellerApply from './pages/SellerApply';
+import SellerOrders from './pages/SellerOrders';
 import SellerProducts from './pages/SellerProducts';
 import './App.css';
 
@@ -44,6 +46,22 @@ export default function App() {
               element={
                 <RequireAuth roles={['SELLER']}>
                   <SellerProducts />
+                </RequireAuth>
+              }
+            />
+            <Route
+              path="/seller/orders"
+              element={
+                <RequireAuth roles={['SELLER']}>
+                  <SellerOrders />
+                </RequireAuth>
+              }
+            />
+            <Route
+              path="/admin/sellers"
+              element={
+                <RequireAuth roles={['ADMIN']}>
+                  <AdminSellers />
                 </RequireAuth>
               }
             />
